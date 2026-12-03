@@ -31,7 +31,7 @@ jobs:
       contents: read
       id-token: write
     env:
-      DOCMETHIS_FIX_VERSION: "0.1.2"
+      DOCMETHIS_FIX_VERSION: "0.1.3"
       # Hooks Git désactivés pour tout le job, y compris les commandes de checkout.
       GIT_CONFIG_COUNT: "1"
       GIT_CONFIG_KEY_0: core.hooksPath
