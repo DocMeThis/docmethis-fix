@@ -13,7 +13,7 @@ jobs:
     # dans le workflow officiel `fix.yml`, approuvé côté Gateway.
     # TODO(F20) : remplacer ce SHA par celui approuvé après publication du
     # workflow renommé.
-    uses: DocMeThis/docmethis-fix/.github/workflows/fix.yml@451867fd879f4fe05e7b0115afe6ea7c9b4977f1
+    uses: DocMeThis/docmethis-fix/.github/workflows/fix.yml@4afe1f1e7dbd883c5baaa6f6c489acda17144026
     permissions:
       contents: read
       id-token: write
